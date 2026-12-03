@@ -117,8 +117,8 @@ tailscale:
   enabled: false
   image:
     repository: ghcr.io/tailscale/tailscale
-    tag: "v1.104.4"
-    digest: "sha256:ed6480b33c6eb67c9cbd203ed42b9fb57e361986725b6856def71b7a3d9e276c"
+    tag: "v1.106.3"
+    digest: "sha256:c5566a976f36ba480daa74c8cb059eba6004e902c9998c08ab876a643ce050b4"
     pullPolicy: IfNotPresent
   authKey:
     # Provide exactly one source when enabled. Inline values are retained in
