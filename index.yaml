@@ -3,6 +3,22 @@ entries:
   gpubox:
   - apiVersion: v2
     appVersion: 26.04-vscodecli-1.144.0
+    created: "2026-12-21T16:31:55.598464607Z"
+    description: Privileged GPU devbox StatefulSet (VS Code CLI tunnel)
+    digest: 11702f8f15e0bcd75b12a1bb4c1ffb970585e8bedb8c59f41c549aa27d9f6e4d
+    keywords:
+    - vscode
+    - tunnel
+    - gpu
+    - devbox
+    - privileged
+    name: gpubox
+    type: application
+    urls:
+    - https://donadiosolutions.github.io/gpubox/gpubox-2.10.1.tgz
+    version: 2.10.1
+  - apiVersion: v2
+    appVersion: 26.04-vscodecli-1.144.0
     created: "2026-10-29T17:51:20.641185041Z"
     description: Privileged GPU devbox StatefulSet (VS Code CLI tunnel)
     digest: 9a3942da7be0187f26c39f5c0c13471e9615e308e3fdb3192d6454bb2565d97e
@@ -641,4 +657,4 @@ entries:
     urls:
     - https://donadiosolutions.github.io/gpubox/gpubox-0.1.0.tgz
     version: 0.1.0
-generated: "2026-10-29T17:51:20.626745446Z"
+generated: "2026-12-21T16:31:55.59747439Z"
