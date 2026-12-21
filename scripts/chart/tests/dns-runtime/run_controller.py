@@ -16,8 +16,8 @@ from typing import Any
 
 
 CORE_IMAGE = (
-    "registry.k8s.io/coredns/coredns:v1.14.7@"
-    "sha256:7efd3c635b03efd68c4e8398fc45f0d993d0e9ab016f72c1cefb0fd6d01aa286"
+    "registry.k8s.io/coredns/coredns:v1.15.0@"
+    "sha256:0a9d8c8ddf34347eb59aad9a8784f0710de88d6d112726d11d271f9bc6daca26"
 )
 APP_IMAGE = (
     "ghcr.io/donadiosolutions/gpubox:v2.6.1@"
