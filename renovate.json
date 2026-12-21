@@ -13,10 +13,7 @@
     "managerFilePatterns": ["/^vscode\\/Containerfile$/"]
   },
   "pip_requirements": {
-    "managerFilePatterns": [
-      "/^vscode\\/requirements\\.txt$/",
-      "/^vscode\\/honcho-cli-requirements\\.(in|txt)$/"
-    ]
+    "managerFilePatterns": ["/^vscode\\/requirements\\.txt$/"]
   },
   "npm": {
     "managerFilePatterns": ["/^vscode\\/package\\.json$/"]
@@ -349,18 +346,6 @@
       "matchManagers": ["pip_requirements"],
       "matchFileNames": ["vscode/requirements.txt"],
       "groupName": "Default Python environment"
-    },
-    {
-      "matchManagers": ["pip_requirements"],
-      "matchFileNames": ["vscode/honcho-cli-requirements.in", "vscode/honcho-cli-requirements.txt"],
-      "groupName": "Default uv tools"
-    },
-    {
-      "description": "pydantic-core is exact-pinned by pydantic; regenerate it with pydantic updates",
-      "matchManagers": ["pip_requirements"],
-      "matchFileNames": ["vscode/honcho-cli-requirements.txt"],
-      "matchPackageNames": ["pydantic-core"],
-      "enabled": false
     },
     {
       "matchManagers": ["npm"],
