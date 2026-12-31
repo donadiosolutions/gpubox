@@ -116,7 +116,7 @@ helm template gpubox "${CHART_DIR}" \
 assert_contains "${render_enabled}" "name: tailscale-sysctl"
 assert_contains "${render_enabled}" "name: tailscale"
 assert_contains "${render_enabled}" "restartPolicy: Always"
-assert_contains "${render_enabled}" "ghcr.io/tailscale/tailscale:v1.104.4@sha256:ed6480b33c6eb67c9cbd203ed42b9fb57e361986725b6856def71b7a3d9e276c"
+assert_contains "${render_enabled}" "ghcr.io/tailscale/tailscale:v1.106.6@sha256:b6f00ab1c0a8423591e587847c58ac21f64c043fc644a161a7f85791dbd94f45"
 assert_contains "${render_enabled}" "name: TS_USERSPACE"
 assert_count "${render_enabled}" 1 "name: TS_USERSPACE"
 assert_contains "${render_enabled}" "name: TS_ACCEPT_DNS"
